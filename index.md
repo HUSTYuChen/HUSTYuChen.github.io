@@ -37,7 +37,7 @@ My long-term goal is to improve the reliability and efficiency of electrical pow
 
 ## News and Updates
 
-- **Dec 2026:** I was awarded an NSFC doctoral student project grant of **RMB 300,000**, funded by the National Natural Science Foundation of China, for **January 2027–December 2028**.
+- **Dec 2026:** I was awarded funding under the **NSFC Young Student Basic Research Program (Ph.D. Students)** (国家自然科学基金青年学生基础研究项目，博士研究生) for **January 2027–December 2028**.
 - **Sep 2025:** I joined The Hong Kong Polytechnic University as a Ph.D. student in the Department of Building Environment and Energy Engineering.
 - **June 2025:** I completed my M.S. in Electrical Engineering at Huazhong University of Science and Technology.
 
