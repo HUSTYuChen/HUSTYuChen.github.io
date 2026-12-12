@@ -6,7 +6,7 @@ title: Publications
 
 # Publications
 
-Latest Update: June 2026&nbsp;  
+Latest Update: Nov. 2026&nbsp;  
 
 ## Thesis
 
@@ -17,13 +17,17 @@ Latest Update: June 2026&nbsp;
 ## Selected Papers
 ### 1. Research about the transformer
 
+- Efficient Computation of Frequency-Dependent Transformer Winding Impedance Using the Surface Admittance Method for Fast Transient Studies
+
+  **Yu Chen**, Pablo Gomez, Jia Hao, Jinxin Cao, Haiyuan Sun, Yuxuan Ding*, Yaping Du**<br>Submitted to IPST(EPSR), 2026<br>
+
 - Boundary-Element-Enhanced PEEC Framework for Transformer Fast Transient Modeling Considering Core-Tank Boundaries and Frequency-Dependent Winding Impedance <br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Binghao Li, Chakhung Yeung, Zhongyong Zhao, Pablo Gomez<br>Submitted to IEEE TPD, 2026<br>
 
-- A Streaming PEEC Method With Strongly Coupled Correction and Fast Multipole Acceleration for Winding Parameter Determination <br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Pablo Gomez<br>Submitted to IEEE PES Letter, 2026<br>
+- A Streaming PEEC Method With Strongly Coupled Correction and Fast Multipole Acceleration for Winding Parameter Determination <br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Pablo Gomez<br>Submitted to IEEE PES Letters, 2026<br>
 
 - Fast Frequency Response Modeling of Power Transformers Using a PEEC-FEM Formulation Accounting for Core Eddy Currents <br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Binghao Li, Chakhung Yeung, Dongchuan Fan, Xiao He, Zhongyong Zhao, Pablo Gomez<br>Submitted to IEEE TPD, 2026<br>
 
-- Hybrid PEEC-CSM Based Calculation of Equivalent Capacitance in Transformers with Different Winding Configurations for Fast Transient Studies <br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Binghao Li, Lian Chen, Chakhung Yeung, Zhongyong Zhao, Pablo Gomez<br>Submitted to IEEE TPD, 2026<br>
+- Equivalent Capacitance Extraction in Transformers Using a Hybrid PEEC-CSM Method for Fast Transient Studies <br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Binghao Li, Lian Chen, Chakhung Yeung, Zhongyong Zhao, Pablo Gomez<br>Submitted to IPST(EPSR), 2026<br>
 
 - [Fast Electromagnetic Transient Modeling of Transformers Based on the Partial Element Equivalent Circuit and Image Methods](https://ieeexplore.ieee.org/abstract/document/11611672)<br>**Yu Chen**, Yuxuan Ding*, Yaping Du**, Binghao Li, Chakhung Yeung, Dongchuan Fan, Quan Zhou, Zhongyong Zhao, Pablo Gomez<br>IEEE Transactions on Power Delivery, 2026<br>
 
@@ -76,6 +80,8 @@ Latest Update: June 2026&nbsp;
 - [High-Fidelity Modeling and Transmission Optimization for the Beamline of HUST-PTF](https://proceedings.jacow.org/sap2023/doi/JACoW-SAP2023-TUPB016.html) <br>**Yu Chen**, Bin Qin*, Xu Liu, Wei Wang, Chengyong Liu<br>14th Symposium on Accelerator Physics (SAP'23), Xichang, China, 10-12 July 2023<br>
 
 ### 4. Other research
+
+- [A Time-Step-Adaptive PEEC Method for Accelerated Simulation of Multiple Indirect Lightning Stroke Events in Distribution Systems](https://ieeexplore.ieee.org/document/11763521/authors#authors)<br>Chakhung Yeung, Yuxuan Ding, Xipeng Chen, Xiao He, **Yu Chen**, Yaping Du, Yanpeng Hao, Jinxin Cao, Jianguo Wang, Ruihan Qi, Lei Jia<br>IEEE Transactions on Power Delivery, 2026<br>
 
 - [Evaluation of Operating State for Smart Electricity Meters Based on Transformer-Encoder-BiLSTM](https://ieeexplore.ieee.org/document/9767546)<br>Zhongyong Zhao*, **Yu Chen (student first)**, Jiangnan Liu, Yingying Cheng, Chao Tang, Chenguo Yao<br>IEEE Transactions on Industrial Informatics, 2022, [[code]](https://github.com/cy1034429432/transfomer-encoder-bilstm-acc-99.5-)<br>
 
