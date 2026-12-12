@@ -5,7 +5,8 @@
     "build": "node scripts/preview.mjs build",
     "preview": "node scripts/preview.mjs serve",
     "check": "node scripts/preview.mjs check",
-    "citations": "node scripts/sync-citations.mjs"
+    "citations": "node scripts/sync-google-scholar.mjs",
+    "test": "node --test scripts/*.test.mjs"
   },
   "devDependencies": {
     "liquidjs": "10.31.0",

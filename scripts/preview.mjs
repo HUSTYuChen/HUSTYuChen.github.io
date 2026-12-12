@@ -72,10 +72,11 @@ async function check(papers) {
   assert(available.length > 0, 'Citation cache must contain real data.');
   for (const citation of available) {
     assert(Number.isInteger(citation.count) && citation.count >= 0);
-    assert(citation.url.startsWith('https://openalex.org/'));
+    assert(citation.source === 'Google Scholar');
+    assert(citation.url.startsWith('https://scholar.google.com/'));
     assert(/^\d{4}-\d{2}-\d{2}$/.test(citation.updated_at));
   }
-  assert(pubs.includes('· OpenAlex</a>'), 'Real citation counts must be rendered as source links.');
+  assert(pubs.includes('· Google Scholar</a>'), 'Real citation counts must be rendered as source links.');
   assert(!pubs.includes('引用次数尚未接入'));
   assert(home.includes('Dec 2028') && !home.includes('June 2028'));
   for (const [url, html] of rendered) {

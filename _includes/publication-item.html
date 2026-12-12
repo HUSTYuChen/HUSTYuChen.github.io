@@ -9,8 +9,8 @@
     {%- if paper.category != 'competition' and paper.category != 'thesis' -%}
       {%- assign citation = site.data.citations[paper.id] -%}
       {%- if paper.status != 'submitted' -%}
-        {%- if citation.status == 'available' -%}<a class="cite" href="{{ citation.url | escape }}" target="_blank" rel="noopener" title="OpenAlex · Updated {{ citation.updated_at }}">Cited by {{ citation.count }} · OpenAlex</a>
-        {%- else -%}<span class="cite" title="This paper is not currently indexed or available in OpenAlex">Cited by — · OpenAlex</span>{%- endif -%}
+        {%- if citation.status == 'available' -%}<a class="cite" href="{{ citation.url | escape }}" target="_blank" rel="noopener" title="{{ citation.source | escape }} · Updated {{ citation.updated_at }}">Cited by {{ citation.count }} · {{ citation.source | escape }}</a>
+        {%- else -%}<span class="cite" title="No verified citation match is currently available for this paper">Cited by — · {{ site.data.citation_summary.source | escape }}</span>{%- endif -%}
       {%- endif -%}
     {%- endif -%}
   </div>

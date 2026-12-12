@@ -1,4 +1,4 @@
-name: Update citation counts
+name: Update Google Scholar citation counts
 
 on:
   schedule:
@@ -23,23 +23,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Refresh public citation data
+      - name: Refresh Google Scholar profile and article counts
         env:
-          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: node scripts/sync-citations.mjs
+          GOOGLE_SCHOLAR_ID: IdX2vO4AAAAJ
+        run: node scripts/sync-google-scholar.mjs
       - name: Commit updated counts and request a Pages build
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          git add _data/citations.json
+          git add _data/citations.json _data/citation_summary.json
           if git diff --cached --quiet; then
             echo "Citation cache is unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update OpenAlex citation counts"
+          git commit -m "Update Google Scholar citation counts"
           git push origin HEAD:main
           # GITHUB_TOKEN commits do not trigger the branch-based Pages build automatically.
           gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

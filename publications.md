@@ -7,9 +7,9 @@ description: Publications, manuscripts under review, and theses by Yu Chen.
 
 # Publications
 
-Publications, manuscripts under review, and theses. Competition manuscripts are listed under [Awards]({{ '/awards/' | relative_url }}#competition-manuscripts).
+Publications, manuscripts under review, and theses.
 
-<p class="note">Citation counts from OpenAlex.</p>
+{% include citation-summary.html %}
 
 <!-- Edit paper entries in _data/publications.json. Shared entries also populate the homepage and Awards. -->
 <div class="filters filter-bar" data-publication-filters hidden role="group" aria-label="Filter publications by topic">

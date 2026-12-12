@@ -1,0 +1,7 @@
+{%- assign summary = site.data.citation_summary -%}
+<dl class="citation-stats" aria-label="{{ summary.source }} citation metrics">
+<div><dt>Total citations</dt><dd>{{ summary.total_citations }}</dd></div>
+<div><dt>h-index</dt><dd>{{ summary.h_index }}</dd></div>
+<div><dt>i10-index</dt><dd>{{ summary.i10_index }}</dd></div>
+</dl>
+<p class="note">Citation counts from <a href="{{ summary.profile_url }}" target="_blank" rel="noopener">{{ summary.source }}</a> · Updated <time datetime="{{ summary.updated_at }}">{{ summary.updated_at }}</time>.<br>Author profile metrics · All years.</p>

@@ -48,9 +48,12 @@
 - `competition` 条目自动展示在 Awards，其他条目展示在 Publications。
 - 首页精选依据已核对的 ORCID Featured works；设 `featured: true`，并用 `featured_order` 指定顺序。**当前是手动维护，不会实时同步 ORCID。**
 - 作者、链接、题目和期刊只需在此修改一次，首页与完整列表同时生效。
-- 引用次数来自 OpenAlex，缓存位于 `_data/citations.json`，不必手工编辑。通过 DOI 匹配，缺少 DOI 时从 ORCID 和严格标题匹配补全；不使用可能混入同名作者的个人总引用数。
-- `.github/workflows/update-citations.yml` 每天北京时间 09:23 更新缓存，并显式请求 GitHub Pages 重新构建。API 暂时失败时保留上次成功的数据；尚未匹配的论文显示 `—`，不记为 `0`。来源与最近成功更新时间显示在徽标的悬浮提示中。
-- 本地执行 `npm run citations` 可手动同步。基本用量无需 key；如遇频繁限流，可在仓库 Actions secrets 中设置可选的 `OPENALEX_API_KEY`，不要写进源码。OpenAlex 的收录范围、更新时间与 Google Scholar 不同。
+- 引用次数现已切换到 **Google Scholar**。免费实现参考 [Zhe Chen 网站的定时抓取与缓存方法](https://github.com/zhechen06/zhechen06.github.io/blob/main/.github/workflows/google-scholar-stats.yml)，本仓库使用无额外依赖的 Node.js 脚本实现，不需要 SerpApi、API key 或付费代理。
+- 逐篇引用缓存位于 `_data/citations.json`；总引用数、h-index、i10-index 来自你 Google Scholar 主页的 **All** 列，保存在 `_data/citation_summary.json`，不再从本站论文子集计算。
+- `.github/workflows/update-citations.yml` 每天北京时间 09:23 正常请求公开主页、保存结果并请求 GitHub Pages 重新构建。Google 返回限流、验证码或异常页面时不尝试绕过，保留上次成功的数值和日期，不改成 `0`。因此是每日尝试自动更新，无法保证每次抓取都成功。
+- 本地执行 `npm run citations` 可手动同步；`GOOGLE_SCHOLAR_ID` 可覆盖默认的 `IdX2vO4AAAAJ`。抓取逻辑在 `scripts/sync-google-scholar.mjs`，解析及匹配逻辑在 `scripts/google-scholar.mjs`，`npm test` 检查指标和解析逻辑。
+- 英文论文按标题严格匹配，中文题目等翻译差异可在对应论文中设置 `scholar_citation_id` 精确关联；尚未匹配的条目显示 `—`，不会使用 OpenAlex 数值冒充 Google Scholar。
+- 当前只保存 JSON 数据，不执行抓取到的网页脚本。统计来源和最后成功更新时间显示在页面及引用徽标中。
 - 原网站部分论文的年份与 ORCID 的正式卷期年份不同；数据保留原网站记录，后续可按希望采用的 online-first / 正式卷期口径统一。
 
 原博客中的 `blogs/NLP.pdf` 当前不在仓库内，因此索引保留笔记名称并标记暂不可用。恢复文件后，在 `blogs.md` 中补回链接即可。
