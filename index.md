@@ -33,7 +33,7 @@ I welcome academic discussions and potential collaborations. Please feel free to
 
 My current research investigates integrated power transformer modeling, encompassing the tank, core, windings, and other constituent components. My broader interests include the application of artificial intelligence to electrical engineering, including data augmentation, anomaly detection, lifelong learning, reinforcement learning, and few-shot learning. I explore these methods for fault diagnosis, system identification, and optimal control.
 
-My long-term goal is to improve the reliability and efficiency of electrical power systems through advances in modeling and intelligent methods for fault diagnosis, system identification, and optimal control. In sum, I hope to devote my talents to making a small contribution to society.
+My long-term goal is to improve the reliability and efficiency of electrical power systems through advances in modeling and intelligent methods for fault diagnosis, system identification, and optimal control. In sum, I hope to devote my talents to improving societal well-being.
 
 ## News and Updates
 
