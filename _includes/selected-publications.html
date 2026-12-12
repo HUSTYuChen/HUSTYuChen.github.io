@@ -1,0 +1,6 @@
+<p class="note">Featured works on my <a href="https://orcid.org/{{ site.owner.orcid }}" target="_blank" rel="noopener">ORCID profile</a>.</p>
+{% assign ordered_papers = site.data.publications | sort: 'featured_order' %}
+<ul class="paper-list">
+{% for publication in ordered_papers %}{% if publication.featured %}{% include publication-item.html paper=publication %}{% endif %}{% endfor %}
+</ul>
+<p class="more"><a href="{{ '/publications/' | relative_url }}">See all publications →</a></p>

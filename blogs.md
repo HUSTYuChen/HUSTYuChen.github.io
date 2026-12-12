@@ -2,23 +2,28 @@
 layout: page
 permalink: /blogs/index.html
 title: Blogs
+description: Yu Chen's study notes on programming, machine learning, and mathematical methods.
 ---
 
-## My Blogs
+# Blogs
 
-### 2023
+Study notes on programming, machine learning, and mathematical methods. All notes below are in Chinese.
 
-- [Cpp_learning (in Chinese)](https://hustyuchen.github.io/blogs/Cpp_learning)
-- [Causal inference (in Chinese)](https://hustyuchen.github.io/blogs/causal_inference.pdf)
+## 2023
 
-### 2022
+<ul class="blog-list">
+<li><a href="{{ '/blogs/Cpp_learning/' | relative_url }}">C++ Learning / C++ 基础入门</a><small>Programming · Web article</small></li>
+<li><a href="{{ '/blogs/causal_inference.pdf' | relative_url }}">Causal Inference / 因果推断</a><small>Machine learning · PDF notes</small></li>
+</ul>
 
-- [Reinforcement learning (in Chinese)](https://hustyuchen.github.io/blogs/Reinforment_learning.pdf)<br>
-- [Natural language process (in Chinese)](https://hustyuchen.github.io/blogs/NLP.pdf)<br>
-- [Variational method (in Chinese)](https://hustyuchen.github.io/blogs/Variational_method.pdf)<br>
+## 2022
 
-<br>
+<ul class="blog-list">
+<li><a href="{{ '/blogs/Reinforment_learning.pdf' | relative_url }}">Reinforcement Learning / 强化学习</a><small>Machine learning · PDF notes</small></li>
+<li>Natural Language Processing / 自然语言处理<small>Machine learning · Notes temporarily unavailable</small></li>
+<li><a href="{{ '/blogs/Variational_method.pdf' | relative_url }}">Variational Methods / 变分法</a><small>Mathematics · PDF notes</small></li>
+</ul>
 
-## Leave a Message
+## Get in Touch
 
-If you want to contact me, my WeChat account is **chen1034429543**.
+For questions or discussions about these notes, email [yu2000.chen@connect.polyu.hk](mailto:yu2000.chen@connect.polyu.hk) or contact me on WeChat: **chen1034429543**.

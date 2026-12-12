@@ -1,0 +1,45 @@
+name: Update citation counts
+
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: citation-refresh
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh public citation data
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: node scripts/sync-citations.mjs
+      - name: Commit updated counts and request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          git add _data/citations.json
+          if git diff --cached --quiet; then
+            echo "Citation cache is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update OpenAlex citation counts"
+          git push origin HEAD:main
+          # GITHUB_TOKEN commits do not trigger the branch-based Pages build automatically.
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

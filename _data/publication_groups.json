@@ -1,0 +1,26 @@
+[
+  {
+    "key": "transformer",
+    "title": "Power Transformers"
+  },
+  {
+    "key": "machine",
+    "title": "Synchronous Machines"
+  },
+  {
+    "key": "beamline",
+    "title": "Proton Therapy Facilities"
+  },
+  {
+    "key": "other",
+    "title": "Other Research"
+  },
+  {
+    "key": "under_review",
+    "title": "Manuscripts Under Review"
+  },
+  {
+    "key": "thesis",
+    "title": "Theses"
+  }
+]

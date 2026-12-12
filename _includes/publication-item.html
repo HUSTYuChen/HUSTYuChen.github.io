@@ -1,0 +1,17 @@
+{%- assign paper = include.paper -%}
+<li data-topic="{{ paper.category }}" data-publication-id="{{ paper.id }}">
+  <span class="paper-title">{% if paper.url != '' %}<a href="{{ paper.url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</span>
+  <span class="record-detail">{{ paper.authors | escape | replace: 'Yu Chen', '<strong>Yu Chen</strong>' }}</span>
+  {% if paper.venue != '' %}<span class="venue">{{ paper.venue | escape }}</span>{% endif %}
+  {% for note in paper.notes %}<span class="record-detail">{{ note | escape }}</span>{% endfor %}
+  <div class="paper-meta">
+    {%- for resource in paper.resources -%}<a href="{{ resource.url | escape }}" target="_blank" rel="noopener">{{ resource.label | escape }} ↗</a>{%- endfor -%}
+    {%- if paper.category != 'competition' and paper.category != 'thesis' -%}
+      {%- assign citation = site.data.citations[paper.id] -%}
+      {%- if paper.status != 'submitted' -%}
+        {%- if citation.status == 'available' -%}<a class="cite" href="{{ citation.url | escape }}" target="_blank" rel="noopener" title="OpenAlex · Updated {{ citation.updated_at }}">Cited by {{ citation.count }} · OpenAlex</a>
+        {%- else -%}<span class="cite" title="This paper is not currently indexed or available in OpenAlex">Cited by — · OpenAlex</span>{%- endif -%}
+      {%- endif -%}
+    {%- endif -%}
+  </div>
+</li>

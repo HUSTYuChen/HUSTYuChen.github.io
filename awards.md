@@ -1,8 +1,10 @@
 ---
 layout: page
 permalink: /awards/index.html
-title: Awards
+title: Awards & Services
 ---
+
+# Awards & Services
 
 ## Scholarships
 
@@ -27,6 +29,15 @@ title: Awards
 - Jan. 2020: Meritorious Winner in Mathematical Contest In Modeling (6%)
 - Sep. 2019: First Prize in the National University Mathematics Competition (Chongqing Region)
 
+## Competition Manuscripts
+
+<div id="competition-manuscripts">
+<ul class="paper-list">
+{% assign manuscripts = site.data.publications | where: 'category', 'competition' %}
+{% for publication in manuscripts %}{% include publication-item.html paper=publication %}{% endfor %}
+</ul>
+</div>
+
 ## Honors
 
 - May 2022: Chongqing Outstanding Graduates
@@ -40,4 +51,4 @@ title: Awards
 - 2018-2019: Worker of the Attendance Department, Southwest University Center Library Management Committee
 - 2018-2019: Monitor of 2018 Electrical Engineering Class 1 at Southwest University
 
-Latest Update: 26 Nov. 2024 &nbsp; 
+Latest Update: 26 Nov. 2024 &nbsp;

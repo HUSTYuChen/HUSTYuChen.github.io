@@ -1,15 +1,17 @@
 title: Yu Chen
 # tagline: Two roads diverged in woods, I took the one less traveled by.
-description: Two roads diverged in woods, I took the one less traveled by.
+description: Yu Chen (Richard), Ph.D. student at The Hong Kong Polytechnic University. Power transformer modeling, frequency response analysis, and intelligent fault diagnosis.
 #Comment out url when working locally to resolve base urls correctly
-url: https://hustyuchen.github.io/
+url: https://hustyuchen.github.io
+baseurl: ""
 
 # Owner/author information
 owner:
   name: Yu Chen
   avatar: fav.png
   #bio: fav.png
-  email: yu_chen2000@hust.edu.cn
+  email: yu2000.chen@connect.polyu.hk
+  orcid: 0000-0001-5468-1380
   # Social networking links are used in author-bio sidebar. Update and remove as you like.
   # twitter: lancecai2002
   # facebook: caihanlin2002
@@ -32,21 +34,21 @@ google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
 # Links to include in top navigation
 # For external links add external: true
 links:
-  - title: About Me
+  - title: MAIN
     url: /
-  - title: Resume
-    url: /file/CV_YuChen.pdf
-  - title: Publications
+  - title: PUBLICATIONS
     url: /publications/
-  - title: Projects
+  - title: PROJECTS
     url: /projects/
-  - title: Awards
+  - title: AWARDS
     url: /awards/
-  - title: Blogs
+  - title: BLOGS
     url: /blogs/
+  - title: CV
+    url: /file/CV_YuChen.pdf
 
 # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-timezone: China/Beijing
+timezone: Asia/Shanghai
 future: true
 highlighter: rouge
 # markdown: kramdown
@@ -78,4 +80,4 @@ disqus:
   shortname: lancecai
 
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
+exclude: ["node_modules", "package.json", "package-lock.json", "scripts", "README.md", "Gemfile", "Gemfile.lock", "lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]

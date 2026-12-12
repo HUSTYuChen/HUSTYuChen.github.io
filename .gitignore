@@ -1,0 +1,8 @@
+node_modules/
+.preview/
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+.env
+.env.local
