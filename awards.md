@@ -8,6 +8,7 @@ title: Awards & Services
 
 ## Scholarships
 
+- Mar. 2025: Fan Mingwu and Jin Liangzan Scholarship (樊明武-金良赞奖学金) (￥5000)<br>
 - Sep. 2024: **Chinese National Scholarship** (￥20000)<br>
 - Sep. 2023:  Second Prize Zhixing Scholarship of Huazhong University of Science and Technology (￥2000)<br>
 - Sep. 2023: First Prize Master Academic Scholarship of Huazhong University of Science and Technology (￥10000)<br>
