@@ -12,6 +12,7 @@ Publications, manuscripts under review, and theses.
 {% include citation-summary.html %}
 
 <!-- Edit paper entries in _data/publications.json. Shared entries also populate the homepage and Awards. -->
+
 <div class="filters filter-bar" data-publication-filters hidden role="group" aria-label="Filter publications by topic">
 <button class="active" data-topic="all" aria-pressed="true">All</button>
 <button data-topic="transformer" aria-pressed="false">Transformers</button>
